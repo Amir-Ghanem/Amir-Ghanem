@@ -15,16 +15,35 @@ Amir Ghanem — software engineer. builder of systems. founder-mode: ON.
 
 ## `> cat about.md`
 
-There is no spoon, only well-structured code.
+> *There is no spoon, only well-structured code.*
 
-- **Building [Engineering Market](#-engineering-market)**: one collaborative workspace for Saudi Arabia's construction and engineering ecosystem, with an AI layer that actually thinks with the user.
-- **Backend-first engineer** on .NET: Clean Architecture, CQRS, vertical slices and microservices, with the production details taken seriously (caching, observability, rate limiting, auditing).
-- **I ship the frontend too**: React + TypeScript, with cinematic WebGL when the product deserves it.
-- **I care about the boring parts**: validation, tests, docs, decision records, so the interesting parts keep working.
+I'm a **software engineer who builds whole systems**: the .NET backend, the React frontend, and the architecture that holds them together. I've shipped products across **legal-tech, government platforms, construction and project management, HR and recruiting, e-learning, healthcare, retail POS and e-commerce**, and I'm now building **[Engineering Market](#-engineering-market)** for the Saudi market.
+
+### `> ./what-i-do`
+
+- **Backend architecture on .NET**: Clean Architecture, CQRS, vertical slices, domain events, and the production details that matter (caching, auditing, observability, rate limiting, background jobs, real-time with SignalR).
+- **Distributed systems**: microservices with API gateways, message brokers, sagas, GraphQL composition, and multi-tenant designs with database-per-tenant isolation.
+- **Full-stack delivery**: React and TypeScript dashboards, Angular, RTL/Arabic-first interfaces, role-based permission systems, and reporting (PDF, Word, Excel).
+- **AI-powered products**: CV screening, assessment generation, video analysis, MCP servers, and AI assistants inside business software.
+- **Fast prototyping**: I turn an idea into a working UI quickly (Lovable, Figma Make, Vite), then harden it into real architecture.
+
+### `> ./how-i-work`
+
+- **Docs before code.** Specs, architecture decision records, design tokens and coding standards, so a project stays consistent as it grows.
+- **AI-assisted engineering, with rules.** My repos carry agent instructions, memory files and decision logs, so AI tools follow the same architecture I would.
+- **Strict boundaries.** One CQRS artifact per file, repositories behind abstractions, validation and error codes everywhere, and no magic strings.
+- **Test what matters.** Unit, integration and end-to-end tests, plus CI pipelines and Docker for repeatable delivery.
+- **Team player.** I work across repositories and teams, as an owner or a contributor.
+
+### `> ./now`
+
+- 🚧 Building **Engineering Market**: AI-assisted workspace for owners, investors, engineering offices, engineers, suppliers and government entities.
+- 🧱 Designing a **multi-tenant microservices foundation** on .NET 10.
+- 🤖 Exploring agent workflows for faster, safer delivery.
 
 <div dir="rtl" align="right">
 
-**نبذة بالعربي:** مهندس برمجيات بيبني **Engineering Market**، منصة بتجمع ملّاك المشاريع والمستثمرين والمكاتب الهندسية والمهندسين والموردين والجهات الحكومية في مساحة عمل واحدة للسوق السعودي. شغلي الأساسي بالـ .NET وبنيان الأنظمة الكبيرة، وبعمل الواجهات بـ React كمان.
+**نبذة بالعربي:** مهندس برمجيات بيبني أنظمة كاملة: الـ backend بـ .NET، والواجهات بـ React، والمعمارية اللي بتربطهم. اشتغلت في مجالات كتير: منصات قانونية وحكومية، وإدارة مشروعات البناء، والموارد البشرية والتوظيف بالذكاء الاصطناعي، والتعليم الإلكتروني، والرعاية الصحية، ونقاط البيع والتجارة الإلكترونية. وحاليًا بابني **Engineering Market**، منصة بتجمع ملّاك المشاريع والمستثمرين والمكاتب الهندسية والمهندسين والموردين والجهات الحكومية في مساحة عمل واحدة للسوق السعودي.
 
 </div>
 

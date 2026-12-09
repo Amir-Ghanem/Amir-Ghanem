@@ -69,7 +69,7 @@
 .k60{animation:f60 9.85s linear -7.61s infinite;opacity:0.82}@keyframes f60{from{transform:translateY(-216px)}to{transform:translateY(290px)}}
 .k61{animation:f61 8.72s linear -4.2s infinite;opacity:0.8}@keyframes f61{from{transform:translateY(-162px)}to{transform:translateY(290px)}}
 .t{font-size:54px;font-weight:700;fill:#00ff41;letter-spacing:6px}
-.s{font-size:20px;fill:#7dffa0;letter-spacing:2px}
+.s{font-size:18px;fill:#7dffa0;letter-spacing:1px}
 .cur{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
 .tt{animation:fi 1.6s ease-out both}@keyframes fi{from{opacity:0}to{opacity:1}}</style>
 <rect width="1000" height="280" fill="url(#vg)"/>
@@ -136,7 +136,7 @@
 <g class="k60"><text class="c"><tspan x="964" y="18" fill-opacity="0.09">A</tspan><tspan x="964" y="36" fill-opacity="0.1">A</tspan><tspan x="964" y="54" fill-opacity="0.13">E</tspan><tspan x="964" y="72" fill-opacity="0.17">B</tspan><tspan x="964" y="90" fill-opacity="0.23">#</tspan><tspan x="964" y="108" fill-opacity="0.29">2</tspan><tspan x="964" y="126" fill-opacity="0.37">/</tspan><tspan x="964" y="144" fill-opacity="0.46">6</tspan><tspan x="964" y="162" fill-opacity="0.56">C</tspan><tspan x="964" y="180" fill-opacity="0.67">5</tspan><tspan x="964" y="198" fill-opacity="0.79">7</tspan><tspan x="964" y="216" fill="#d8ffe2" fill-opacity="1">D</tspan></text></g>
 <g class="k61"><text class="c"><tspan x="980" y="18" fill-opacity="0.09">5</tspan><tspan x="980" y="36" fill-opacity="0.12">D</tspan><tspan x="980" y="54" fill-opacity="0.17">3</tspan><tspan x="980" y="72" fill-opacity="0.25">2</tspan><tspan x="980" y="90" fill-opacity="0.34">8</tspan><tspan x="980" y="108" fill-opacity="0.46">#</tspan><tspan x="980" y="126" fill-opacity="0.59">2</tspan><tspan x="980" y="144" fill-opacity="0.75">6</tspan><tspan x="980" y="162" fill="#d8ffe2" fill-opacity="1">3</tspan></text></g>
 <rect width="1000" height="280" fill="url(#vig)"/>
-<rect x="150" y="80" width="700" height="120" rx="6" fill="#000" fill-opacity="0.55"/>
+<rect x="110" y="80" width="780" height="120" rx="6" fill="#000" fill-opacity="0.55"/>
 <g filter="url(#glow)" class="tt"><text x="500" y="143" text-anchor="middle" class="t">AMIR GHANEM<tspan class="cur">_</tspan></text>
-<text x="500" y="182" text-anchor="middle" class="s">&gt; building Engineering Market for Saudi Arabia</text></g>
+<text x="500" y="182" text-anchor="middle" class="s">&gt; .NET engineer · full-stack builder · AI-assisted systems</text></g>
 </svg>
