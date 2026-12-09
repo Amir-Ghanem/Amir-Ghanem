@@ -64,6 +64,22 @@ A collaborative workspace for the Saudi construction and engineering sector, con
 
 ---
 
+## `> ./contact.sh`
+
+```text
+[+] email     amirghanem34@gmail.com
+[+] phone     0548925650
+[+] phone     0549617404
+```
+
+<p>
+  <a href="mailto:amirghanem34@gmail.com"><img src="https://img.shields.io/badge/EMAIL-amirghanem34%40gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=00ff41&labelColor=000000&color=00ff41" alt="Email"/></a>
+  <a href="https://wa.me/966548925650"><img src="https://img.shields.io/badge/WHATSAPP-0548925650-000000?style=for-the-badge&logo=whatsapp&logoColor=00ff41&labelColor=000000&color=00ff41" alt="WhatsApp 0548925650"/></a>
+  <a href="https://wa.me/966549617404"><img src="https://img.shields.io/badge/WHATSAPP-0549617404-000000?style=for-the-badge&logo=whatsapp&logoColor=00ff41&labelColor=000000&color=00ff41" alt="WhatsApp 0549617404"/></a>
+</p>
+
+---
+
 <div align="center">
 <img src="./footer.svg" alt="Matrix rain footer" width="100%"/>
 </div>
