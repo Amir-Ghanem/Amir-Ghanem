@@ -50,15 +50,22 @@ A collaborative workspace for the Saudi construction and engineering sector, con
 - Built around a written frontend architecture, a design language and a full UI/UX spec library
 - Planned with i18n, accessibility and PDPL compliance in mind
 
-### Repositories
+### Top 10 builds
+
+<sub>Ranked by technical depth, real-world importance and showcase value.</sub>
 
 | # | Project | What it is | Stack |
 | :-: | :-- | :-- | :-- |
-| 01 | 🔒 **Lawyer Secretary** | Enterprise legal-practice management system with real-time updates, built as a monolith with vertical slices | `.NET 10` `EF Core` `MediatR` `Redis` `SignalR` `React` `Flutter` |
-| 02 | 🔒 **BaseMicroservices** | Cloud-native microservices blueprint, evolved from a Clean Architecture base | `.NET` `Microservices` `Architecture` |
-| 03 | [**BiyLine API**](https://github.com/mahmmoudkinawy/BiyLine-API) | E-commerce and logistics backend: products, baskets, coupons, inventory, warehouses, shipments and expenses *(contributor)* | `.NET 7` `MediatR` `Hangfire` `SignalR` `Docker` |
-| 04 | [**ACC Website**](https://github.com/Amir-Ghanem/project) | Corporate website with projects, services, blog, careers, auth and an admin area | `React` `TypeScript` `Vite` `Tailwind` `MUI` `Framer Motion` |
-| 05 | [**SimpleTask**](https://github.com/Amir-Ghanem/SimpleTask) | Employee and department management app with a repository layer and migrations | `ASP.NET MVC` `EF Core` `SQL Server` |
+| 01 | 🔒 **Lawyer Secretary** | Enterprise legal-practice management system with real-time updates, built as a monolith with vertical slices, a strict Clean Architecture and a full documentation and test suite | `.NET 10` `EF Core` `MediatR` `Redis` `SignalR` `React` `Flutter` |
+| 02 | 🔒 **Engineering Office Governance** | Arabic-first (RTL) platform to manage engineering offices: qualification requests, employee and certificate tracking, violations, invoices, courses, complaints, archives, reporting and fine-grained role permissions, over several backend microservices | `React` `TypeScript` `MUI` `Tailwind` `Recharts` `SignalR` |
+| 03 | 🔒 **Engineering Marketplace** | Marketplace prototype for construction projects: auth with OTP, project posting, offers, dashboards, plus an AI bill-of-quantities and plan viewer | `React` `TanStack Router + Query` `TypeScript` `Zod` |
+| 04 | 🔒 **Project Management Platform (PMO)** | Project-management-office suite: dashboards and KPIs, project stages, financial claims, submittals and a task manager, with PDF, Word and Excel reporting and push notifications | `.NET 6` `EF Core` `MediatR` `QuestPDF` `Firebase` `Docker` `Azure Pipelines` |
+| 05 | 🔒 **HR AI** | AI hiring toolkit: CV screening, assessment generation and validation, and video analysis, served through an MCP server | `Python` `MCP` `Docker` `Render` |
+| 06 | 🔒 **Construction Marketplace UI/UX** | Multi-sided marketplace design: post a project, browse providers, materials market, messaging, AI estimation and an admin dashboard | `React` `TypeScript` `Tailwind v4` `Vite` |
+| 07 | 🔒 **HR System** | Microservices hiring platform: API gateway, auth, candidates, interviews, jobs, notifications, background jobs and a GraphQL composition layer | `.NET 8` `YARP` `MassTransit` `RabbitMQ` `Quartz` `HotChocolate` |
+| 08 | 🔒 **BaseMicroservices** | Blueprint for a cloud-native, multi-tenant microservices foundation: DB-per-tenant isolation, sagas, API gateway and distributed-safe migrations | `.NET 10` `MassTransit` `YARP` `Aspire` `Keycloak` |
+| 09 | 🔒 **ElevateEd** | E-learning platform with student, teacher and admin dashboards: courses, exams, question bank, progress tracking and subscriptions | `React` `TypeScript` `TanStack Query` `Zod` `Playwright` |
+| 10 | [**BiyLine API**](https://github.com/mahmmoudkinawy/BiyLine-API) | E-commerce and logistics backend: products, baskets, coupons, inventory, warehouses, shipments and expenses *(contributor)* | `.NET 7` `MediatR` `Hangfire` `SignalR` `Docker` |
 
 <sub>🔒 private repositories, shown for reference.</sub>
 
@@ -68,14 +75,10 @@ A collaborative workspace for the Saudi construction and engineering sector, con
 
 ```text
 [+] email     amirghanem34@gmail.com
-[+] phone     0548925650
-[+] phone     0549617404
 ```
 
 <p>
   <a href="mailto:amirghanem34@gmail.com"><img src="https://img.shields.io/badge/EMAIL-amirghanem34%40gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=00ff41&labelColor=000000&color=00ff41" alt="Email"/></a>
-  <a href="https://wa.me/966548925650"><img src="https://img.shields.io/badge/WHATSAPP-0548925650-000000?style=for-the-badge&logo=whatsapp&logoColor=00ff41&labelColor=000000&color=00ff41" alt="WhatsApp 0548925650"/></a>
-  <a href="https://wa.me/966549617404"><img src="https://img.shields.io/badge/WHATSAPP-0549617404-000000?style=for-the-badge&logo=whatsapp&logoColor=00ff41&labelColor=000000&color=00ff41" alt="WhatsApp 0549617404"/></a>
 </p>
 
 ---
