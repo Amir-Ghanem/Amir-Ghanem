@@ -17,7 +17,7 @@ Amir Ghanem — software engineer. builder of systems. founder-mode: ON.
 
 > *There is no spoon, only well-structured code.*
 
-I'm a **software engineer who builds whole systems**: the .NET backend, the React frontend, and the architecture that holds them together. I've shipped products across **legal-tech, government platforms, construction and project management, HR and recruiting, e-learning, healthcare, retail POS and e-commerce**, and I'm now building **[Engineering Market](#-engineering-market)** for the Saudi market.
+I'm a **software engineer who builds whole systems**: the .NET backend, the React frontend, and the architecture that holds them together. I've shipped products across **legal-tech, government platforms, construction and project management, HR and recruiting, e-learning, healthcare, retail POS and e-commerce**, and I'm now building **[Facility Manager](#-facility-manager)** for Egypt and Saudi Arabia.
 
 ### `> ./what-i-do`
 
@@ -37,13 +37,13 @@ I'm a **software engineer who builds whole systems**: the .NET backend, the Reac
 
 ### `> ./now`
 
-- 🚧 Building **Engineering Market**: AI-assisted workspace for owners, investors, engineering offices, engineers, suppliers and government entities.
+- 🚧 Building **Facility Manager**: property and facility management for owners and offices in Egypt and Saudi Arabia.
 - 🧱 Designing a **multi-tenant microservices foundation** on .NET 10.
 - 🤖 Exploring agent workflows for faster, safer delivery.
 
 <div dir="rtl" align="right">
 
-**نبذة بالعربي:** مهندس برمجيات بيبني أنظمة كاملة: الـ backend بـ .NET، والواجهات بـ React، والمعمارية اللي بتربطهم. اشتغلت في مجالات كتير: منصات قانونية وحكومية، وإدارة مشروعات البناء، والموارد البشرية والتوظيف بالذكاء الاصطناعي، والتعليم الإلكتروني، والرعاية الصحية، ونقاط البيع والتجارة الإلكترونية. وحاليًا بابني **Engineering Market**، منصة بتجمع ملّاك المشاريع والمستثمرين والمكاتب الهندسية والمهندسين والموردين والجهات الحكومية في مساحة عمل واحدة للسوق السعودي.
+**نبذة بالعربي:** مهندس برمجيات بيبني أنظمة كاملة: الـ backend بـ .NET، والواجهات بـ React، والمعمارية اللي بتربطهم. اشتغلت في مجالات كتير: منصات قانونية وحكومية، وإدارة مشروعات البناء، والموارد البشرية والتوظيف بالذكاء الاصطناعي، والتعليم الإلكتروني، والرعاية الصحية، ونقاط البيع والتجارة الإلكترونية. وحاليًا بابني **Facility Manager**، نظام لإدارة العقارات والمرافق للملّاك والمكاتب في مصر والسعودية.
 
 </div>
 
@@ -59,17 +59,15 @@ I'm a **software engineer who builds whole systems**: the .NET backend, the Reac
 
 ## `> ls ~/projects`
 
-### 🌐 Engineering Market
-> **Flagship · in active development**
+### 🏢 Facility Manager
+> **In active development**
 
-A collaborative workspace for the Saudi construction and engineering sector, connecting project owners, investors, engineering offices, individual engineers, suppliers and government entities.
+Property and facility management for owners and offices in Egypt and Saudi Arabia, from the empty unit to the signed lease and the repair after it.
 
-- AI-assisted experience: Engineering Assistant, Command Center and a Universal Command Palette
-- Scroll-driven cinematic landing page (React + WebGL / React Three Fiber)
-- Built around a written frontend architecture, a design language and a full UI/UX spec library
-- Planned with i18n, accessibility and PDPL compliance in mind
+- Covers units, leases, rent collection and maintenance requests
+- My part: the whole frontend, and part of the backend
 
-### Top 10 builds
+### Top builds
 
 <sub>Ranked by technical depth, real-world importance and showcase value.</sub>
 
@@ -77,14 +75,12 @@ A collaborative workspace for the Saudi construction and engineering sector, con
 | :-: | :-- | :-- | :-- |
 | 01 | 🔒 **Lawyer Secretary** | Enterprise legal-practice management system with real-time updates, built as a monolith with vertical slices, a strict Clean Architecture and a full documentation and test suite | `.NET 10` `EF Core` `MediatR` `Redis` `SignalR` `React` `Flutter` |
 | 02 | 🔒 **Engineering Office Governance** | Arabic-first (RTL) platform to manage engineering offices: qualification requests, employee and certificate tracking, violations, invoices, courses, complaints, archives, reporting and fine-grained role permissions, over several backend microservices | `React` `TypeScript` `MUI` `Tailwind` `Recharts` `SignalR` |
-| 03 | 🔒 **Engineering Marketplace** | Marketplace prototype for construction projects: auth with OTP, project posting, offers, dashboards, plus an AI bill-of-quantities and plan viewer | `React` `TanStack Router + Query` `TypeScript` `Zod` |
-| 04 | 🔒 **Project Management Platform (PMO)** | Project-management-office suite: dashboards and KPIs, project stages, financial claims, submittals and a task manager, with PDF, Word and Excel reporting and push notifications | `.NET 6` `EF Core` `MediatR` `QuestPDF` `Firebase` `Docker` `Azure Pipelines` |
-| 05 | 🔒 **HR AI** | AI hiring toolkit: CV screening, assessment generation and validation, and video analysis, served through an MCP server | `Python` `MCP` `Docker` `Render` |
-| 06 | 🔒 **Construction Marketplace UI/UX** | Multi-sided marketplace design: post a project, browse providers, materials market, messaging, AI estimation and an admin dashboard | `React` `TypeScript` `Tailwind v4` `Vite` |
-| 07 | 🔒 **HR System** | Microservices hiring platform: API gateway, auth, candidates, interviews, jobs, notifications, background jobs and a GraphQL composition layer | `.NET 8` `YARP` `MassTransit` `RabbitMQ` `Quartz` `HotChocolate` |
-| 08 | 🔒 **BaseMicroservices** | Blueprint for a cloud-native, multi-tenant microservices foundation: DB-per-tenant isolation, sagas, API gateway and distributed-safe migrations | `.NET 10` `MassTransit` `YARP` `Aspire` `Keycloak` |
-| 09 | 🔒 **ElevateEd** | E-learning platform with student, teacher and admin dashboards: courses, exams, question bank, progress tracking and subscriptions | `React` `TypeScript` `TanStack Query` `Zod` `Playwright` |
-| 10 | [**BiyLine API**](https://github.com/mahmmoudkinawy/BiyLine-API) | E-commerce and logistics backend: products, baskets, coupons, inventory, warehouses, shipments and expenses *(contributor)* | `.NET 7` `MediatR` `Hangfire` `SignalR` `Docker` |
+| 03 | 🔒 **Project Management Platform (PMO)** | Project-management-office suite: dashboards and KPIs, project stages, financial claims, submittals and a task manager, with PDF, Word and Excel reporting and push notifications | `.NET 6` `EF Core` `MediatR` `QuestPDF` `Firebase` `Docker` `Azure Pipelines` |
+| 04 | 🔒 **HR AI** | AI hiring toolkit: CV screening, assessment generation and validation, and video analysis, served through an MCP server | `Python` `MCP` `Docker` `Render` |
+| 05 | 🔒 **HR System** | Microservices hiring platform: API gateway, auth, candidates, interviews, jobs, notifications, background jobs and a GraphQL composition layer | `.NET 8` `YARP` `MassTransit` `RabbitMQ` `Quartz` `HotChocolate` |
+| 06 | 🔒 **BaseMicroservices** | Blueprint for a cloud-native, multi-tenant microservices foundation: DB-per-tenant isolation, sagas, API gateway and distributed-safe migrations | `.NET 10` `MassTransit` `YARP` `Aspire` `Keycloak` |
+| 07 | 🔒 **ElevateEd** | E-learning platform with student, teacher and admin dashboards: courses, exams, question bank, progress tracking and subscriptions | `React` `TypeScript` `TanStack Query` `Zod` `Playwright` |
+| 08 | [**BiyLine API**](https://github.com/mahmmoudkinawy/BiyLine-API) | E-commerce and logistics backend: products, baskets, coupons, inventory, warehouses, shipments and expenses *(contributor)* | `.NET 7` `MediatR` `Hangfire` `SignalR` `Docker` |
 
 <sub>🔒 private repositories, shown for reference.</sub>
 
