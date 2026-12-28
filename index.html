@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>Amir Ghanem</title>
+<meta name="description" content="Amir Ghanem, software engineer. Whole systems: .NET backends, React interfaces and the architecture between them.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#020503">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23020503'/%3E%3Cpath d='M9 6v14M16 10v16M23 5v11' stroke='%2300e65c' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/alexandria-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>
+// Set the language before the first paint, so the page never flips direction in view.
+(() => {
+  let l = new URLSearchParams(location.search).get('lang');
+  try { l = l || localStorage.getItem('lang') } catch {}
+  l = l || (navigator.language || 'en').slice(0, 2);
+  if (l === 'ar') { document.documentElement.lang = 'ar'; document.documentElement.dir = 'rtl' }
+})();
+</script>
+</head>
+<body>
+<canvas id="rain" aria-hidden="true"></canvas>
+
+<nav aria-label="Main">
+  <a class="me" href="#top"><span class="en">Amir Ghanem</span><span class="ar">أمير غانم</span></a>
+  <a href="#offices"><span class="en">Work</span><span class="ar">أعمالي</span></a>
+  <a class="wide" href="#more"><span class="en">More projects</span><span class="ar">مشاريع أخرى</span></a>
+  <a class="wide" href="#skills"><span class="en">Skills</span><span class="ar">المهارات</span></a>
+  <a href="#contact"><span class="en">Contact</span><span class="ar">تواصل</span></a>
+  <button id="lang" type="button"><span class="en" lang="ar">العربية</span><span class="ar" lang="en">English</span></button>
+  <button id="pause" type="button" aria-pressed="false"><span class="en">Pause</span><span class="ar">إيقاف</span></button>
+</nav>
+
+<main>
+<section id="top" class="film">
+<div class="pin">
+  <div class="name" data-mask-en="AMIR|GHANEM" data-mask-ar="أمير|غانم" aria-hidden="true"><span class="en">AMIR<br>GHANEM</span><span class="ar">أمير<br>غانم</span></div>
+  <div class="intro">
+    <h1><span class="en">I build whole systems, from the database to the screen</span><span class="ar">أبني أنظمة كاملة، من قاعدة البيانات إلى الشاشة</span></h1>
+    <p><span class="en">Software engineer with more than five years of experience. .NET behind, React in front, and the architecture that holds them together.</span><span class="ar">مهندس برمجيات بخبرة تزيد على خمس سنوات. ‎.NET في الخلفية، وReact في الواجهة، والمعمارية التي تربط بينهما.</span></p>
+  </div>
+</div>
+</section>
+
+<section class="film scene" id="offices">
+  <div class="pin">
+    <div class="text">
+      <h2><span class="en">Engineering offices, governed in one place</span><span class="ar">حوكمة المكاتب الهندسية في مكان واحد</span></h2>
+      <p><span class="en">A platform for a government body in Saudi Arabia. Offices register, get evaluated every quarter, answer violations and manage their own staff.</span><span class="ar">منصة لجهة حكومية في السعودية. تسجّل فيها المكاتب، وتُقيَّم كل ربع سنة، وترد على المخالفات، وتدير موظفيها.</span></p>
+      <ol class="steps"></ol>
+      <p class="stack" dir="ltr">React, TypeScript, MUI, Tailwind, Recharts, SignalR</p>
+    </div>
+    <div class="stage"></div>
+  </div>
+</section>
+
+<section class="film scene" id="baraem">
+  <div class="pin">
+    <div class="text">
+      <h2><span class="en">A nursery's whole day, from <span style="white-space:nowrap">drop-off</span> to payroll</span><span class="ar">يوم الحضانة كله، من الاستقبال إلى الرواتب</span></h2>
+      <p><span class="en">Baraem runs nurseries in Egypt and Saudi Arabia: admissions, children, care, fees, staff and payroll.</span><span class="ar">براعم يدير الحضانات في مصر والسعودية: القبول والأطفال والرعاية والرسوم والفريق والرواتب.</span></p>
+      <ol class="steps"></ol>
+      <p class="stack" dir="ltr">React 19, TypeScript, React Query, React Hook Form, Zod, SignalR, Vitest</p>
+    </div>
+    <div class="stage"></div>
+  </div>
+</section>
+
+<section class="film scene" id="operations">
+  <div class="pin">
+    <div class="text">
+      <h2><span class="en">Four government systems behind one login</span><span class="ar">أربعة أنظمة حكومية بدخول واحد</span></h2>
+      <p><span class="en">Projects, field quality, tasks and a plant nursery, for a government body in Saudi Arabia. Each employee sees only the systems they need.</span><span class="ar">المشاريع والجودة الميدانية والمهام والمشتل، لجهة حكومية في السعودية. كل موظف يرى الأنظمة التي تخصه فقط.</span></p>
+      <ol class="steps"></ol>
+      <p class="stack" dir="ltr">.NET 6, EF Core, MediatR, QuestPDF, Firebase, Docker, Azure Pipelines</p>
+    </div>
+    <div class="stage"></div>
+  </div>
+</section>
+
+<section class="film scene" id="lawyer">
+  <div class="pin">
+    <div class="text">
+      <h2><span class="en">A law office that never misses a hearing</span><span class="ar">مكتب محاماة لا تفوته جلسة</span></h2>
+      <p><span class="en">Lawyer Secretary keeps hearings, cases, clients, documents and fees, updated live for everyone in the office. Arabic and English, light and dark.</span><span class="ar">سكرتير المحامي يجمع الجلسات والقضايا والموكلين والمستندات والأتعاب، وتتحدث لحظيًا لكل من في المكتب. بالعربية والإنجليزية، وبمظهر فاتح وداكن.</span></p>
+      <ol class="steps"></ol>
+      <p class="stack" dir="ltr">React 19, TypeScript, TanStack Query, SignalR, Zod, Motion</p>
+    </div>
+    <div class="stage"></div>
+  </div>
+</section>
+
+<section class="film scene" id="click">
+  <div class="pin">
+    <div class="text">
+      <h2><span class="en">What happens after one click</span><span class="ar">ماذا يحدث بعد ضغطة واحدة</span></h2>
+      <p><span class="en">The same path runs through the systems I build. Each layer has one job, so a change in one leaves the others alone.</span><span class="ar">هذا هو المسار في الأنظمة التي أبنيها. لكل طبقة مهمة واحدة، فلا يمس التغيير في واحدة بقية الطبقات.</span></p>
+      <ol class="steps"></ol>
+    </div>
+    <div class="stage words"><div class="name" aria-hidden="true"></div><p class="say" aria-live="off"></p></div>
+  </div>
+</section>
+
+<section class="film scene" id="languages">
+  <div class="pin">
+    <div class="text">
+      <h2><span class="en">One screen, read from both sides</span><span class="ar">شاشة واحدة، تُقرأ من الجهتين</span></h2>
+      <p><span class="en">Arabic is not a mirrored afterthought. Menus, tables, dates and money are laid out for each direction. Drag the line to compare.</span><span class="ar">العربية ليست نسخة معكوسة أُضيفت في الآخر. القوائم والجداول والتواريخ والمبالغ مرتبة لكل اتجاه. اسحب الخط وقارن.</span></p>
+      <p class="stack" dir="ltr">i18next, React, Readex Pro</p>
+    </div>
+    <div class="stage split" dir="ltr"><div class="over"></div><b></b><input id="split" type="range" min="0" max="100" value="100" aria-label="Arabic and English / العربية والإنجليزية"></div>
+  </div>
+</section>
+
+<section class="film" id="roles">
+  <div class="pin">
+    <h2><span class="en">A selection of my projects, and my part in each</span><span class="ar">مختارات من مشاريعي، ودوري في كل منها</span></h2>
+    <table><thead><tr><td></td><th scope="col"><span class="en">Business</span><span class="ar">البزنس</span></th><th scope="col"><span class="en">Backend</span><span class="ar">Backend</span></th><th scope="col"><span class="en">Frontend</span><span class="ar">الواجهات</span></th><th scope="col"><span class="en">Team lead</span><span class="ar">قيادة الفريق</span></th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><span class="en">Engineering offices</span><span class="ar">المكاتب الهندسية</span></th><td></td><td><i style="--d:0ms"></i><span class="sr"><span class="en">My part</span><span class="ar">دوري</span></span></td><td><i style="--d:60ms"></i><span class="sr"><span class="en">My part</span><span class="ar">دوري</span></span></td><td></td></tr>
+      <tr><th scope="row"><span class="en">Baraem</span><span class="ar">براعم</span></th><td><i style="--d:120ms"></i><span class="sr"><span class="en">My part</span><span class="ar">دوري</span></span></td><td></td><td><i style="--d:180ms"></i><span class="sr"><span class="en">My part</span><span class="ar">دوري</span></span></td><td></td></tr>
+      <tr><th scope="row"><span class="en">Government systems</span><span class="ar">الأنظمة الحكومية</span></th><td></td><td><i style="--d:240ms"></i><span class="sr"><span class="en">My part</span><span class="ar">دوري</span></span></td><td></td><td><i style="--d:300ms"></i><span class="sr"><span class="en">My part</span><span class="ar">دوري</span></span></td></tr>
+      <tr><th scope="row"><span class="en">Lawyer Secretary</span><span class="ar">سكرتير المحامي</span></th><td></td><td></td><td><i style="--d:360ms"></i><span class="sr"><span class="en">My part</span><span class="ar">دوري</span></span></td><td></td></tr>
+      <tr><th scope="row">HR System</th><td></td><td><i style="--d:420ms"></i><span class="sr"><span class="en">My part</span><span class="ar">دوري</span></span></td><td></td><td></td></tr>
+      <tr><th scope="row">HR AI</th><td></td><td><i style="--d:480ms"></i><span class="sr"><span class="en">My part</span><span class="ar">دوري</span></span></td><td></td><td></td></tr>
+      <tr><th scope="row">ElevateEd</th><td></td><td></td><td><i style="--d:540ms"></i><span class="sr"><span class="en">My part</span><span class="ar">دوري</span></span></td><td></td></tr>
+      <tr><th scope="row">BiyLine</th><td></td><td><i class="half" style="--d:600ms"></i><span class="sr"><span class="en">Part of it</span><span class="ar">جزء منه</span></span></td><td></td><td></td></tr>
+      <tr><th scope="row">Facility Manager</th><td></td><td><i class="half" style="--d:660ms"></i><span class="sr"><span class="en">Part of it</span><span class="ar">جزء منه</span></span></td><td><i style="--d:720ms"></i><span class="sr"><span class="en">My part</span><span class="ar">دوري</span></span></td><td></td></tr>
+    </tbody></table>
+    <p><span class="en">A half bar means I built part of it. These are not all my projects: I have also worked on healthcare and point-of-sale systems.</span><span class="ar">نصف الشريط يعني أنني بنيت جزءًا منه. وهذه ليست كل مشاريعي: عملت أيضًا على أنظمة للرعاية الصحية ونقاط البيع.</span></p>
+  </div>
+</section>
+
+<section class="film scene" id="now">
+  <div class="pin">
+    <div class="text">
+      <h2><span class="en">What I am working on now: Facility Manager</span><span class="ar">ما أعمل عليه الآن: Facility Manager</span></h2>
+      <p class="role"><span class="en">In development</span><span class="ar">قيد التطوير</span></p>
+      <p><span class="en">Property and facility management for owners and offices in Egypt and Saudi Arabia, from the empty unit to the signed lease and the repair after it.</span><span class="ar">إدارة العقارات والمرافق للملّاك والمكاتب في مصر والسعودية، من الوحدة الخالية إلى العقد الموقّع، ثم الصيانة بعده.</span></p>
+      <ol class="steps"></ol>
+    </div>
+    <div class="stage words"><svg viewBox="0 0 1440 640" aria-hidden="true"></svg><p class="say"></p></div>
+  </div>
+</section>
+
+<section id="more">
+  <h2><span class="en">More projects</span><span class="ar">مشاريع أخرى</span></h2>
+  <ul class="list">
+    <li><h3>HR System</h3><p><span class="en">A hiring platform split into services: candidates, jobs, interviews, notifications and a gateway in front.</span><span class="ar">منصة توظيف مقسمة إلى خدمات: المرشحون والوظائف والمقابلات والإشعارات، وأمامها بوابة واحدة.</span></p><small dir="ltr">.NET 8, YARP, RabbitMQ, GraphQL</small></li>
+    <li><h3>HR AI</h3><p><span class="en">Screens CVs, writes assessments and analyses interview videos.</span><span class="ar">يفرز السير الذاتية، ويُعد الاختبارات، ويحلل فيديوهات المقابلات.</span></p><small dir="ltr">Python, MCP, Docker</small></li>
+    <li><h3>ElevateEd</h3><p><span class="en">Online learning with courses, exams, a question bank and a dashboard for each role.</span><span class="ar">تعليم إلكتروني بدورات واختبارات وبنك أسئلة ولوحة لكل دور.</span></p><small dir="ltr">React, TypeScript, Playwright</small></li>
+    <li><h3><a href="https://github.com/mahmmoudkinawy/BiyLine-API">BiyLine API</a></h3><p><span class="en">The backend of a shop: products, coupons, warehouses and shipments. I was a contributor.</span><span class="ar">الـ backend لمتجر إلكتروني: المنتجات والكوبونات والمستودعات والشحنات. شاركت في تطويره.</span></p><small dir="ltr">.NET 7, MediatR, Hangfire</small></li>
+  </ul>
+</section>
+
+<section id="skills">
+  <h2><span class="en">What I build with</span><span class="ar">ما أبني به</span></h2>
+  <dl>
+    <div><dt><span class="en">Backend</span><span class="ar">الـ Backend</span></dt><dd dir="ltr">C#, ASP.NET Core, EF Core, MediatR, SignalR, SQL Server, Redis</dd></div>
+    <div><dt><span class="en">Architecture</span><span class="ar">المعمارية</span></dt><dd dir="ltr">Clean Architecture, CQRS, vertical slices, microservices, multi-tenant systems</dd></div>
+    <div><dt><span class="en">Frontend</span><span class="ar">الواجهات</span></dt><dd dir="ltr">React, TypeScript, Angular, Tailwind, MUI, right-to-left interfaces</dd></div>
+    <div><dt><span class="en">Delivery</span><span class="ar">التشغيل</span></dt><dd dir="ltr">Docker, Azure Pipelines, automated tests, RabbitMQ, API gateways</dd></div>
+    <div><dt><span class="en">AI</span><span class="ar">الذكاء الاصطناعي</span></dt><dd dir="ltr">MCP servers, CV screening, assistants inside business software</dd></div>
+  </dl>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="name" data-mask-en="SALAM" data-mask-ar="سلام" aria-hidden="true"><span class="en">SALAM</span><span class="ar">سلام</span></div>
+  <h2><span class="en">Tell me what you want to build</span><span class="ar">احكِ لي ما الذي تريد بناءه</span></h2>
+  <ul class="links">
+    <li><a href="https://wa.me/966549617404"><b>WhatsApp</b><span dir="ltr">+966 54 961 7404</span></a></li>
+    <li><a href="mailto:amirghanem34@gmail.com"><b><span class="en">Email</span><span class="ar">البريد</span></b><span dir="ltr">amirghanem34@gmail.com</span></a></li>
+    <li><a href="https://www.linkedin.com/in/amir-ghanem-88971a143/"><b>LinkedIn</b><span dir="ltr">amir-ghanem-88971a143</span></a></li>
+    <li><a href="https://github.com/Amir-Ghanem"><b>GitHub</b><span dir="ltr">Amir-Ghanem</span></a></li>
+  </ul>
+  <p class="note"><span class="en">The screens are from the real apps, with sample data. Client names and logos are removed.</span><span class="ar">الشاشات من التطبيقات الحقيقية ببيانات تجريبية، وأُزيلت أسماء العملاء وشعاراتهم.</span></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
